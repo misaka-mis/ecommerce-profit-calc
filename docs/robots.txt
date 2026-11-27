@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://misaka-mis.github.io/ecommerce-profit-calc/sitemap.xml

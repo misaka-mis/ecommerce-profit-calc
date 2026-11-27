@@ -1,0 +1,5 @@
+# E-commerce Profit & Break-even ROI Calculator
+> Free offline-capable profit, fee, return-rate, and break-even ROI calculator for Taobao, PDD, and Xianyu sellers.
+- [Live Web App](https://misaka-mis.github.io/ecommerce-profit-calc/)
+- [GitHub Repo (MIT)](https://github.com/misaka-mis/ecommerce-profit-calc)
+- [Pro Excel + Guide](https://afdian.com/a/dismuse)
